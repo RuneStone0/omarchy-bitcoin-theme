@@ -28,7 +28,7 @@ bitcoin`).
 | file | what it does |
 |---|---|
 | `colors.toml` | the palette: background, foreground, accent, selection, muted, the 16 ANSI colours and the semantic aliases |
-| `backgrounds/01-bitcoin-blocks.png` | 3840x2160 wallpaper: faint block grid, big orange mark, `21,000,000 · NOT ONE MORE` |
+| `backgrounds/01-bitcoin-blocks.png` | 3840x2160 wallpaper: graphite black, faint block grid, tracked mono wordmark, large orange mark |
 | `preview.png` | 2560x1440 preview card, generated from the wallpaper |
 
 No `unlock.png`, so the theme does not appear under *Style > Unlock*. No `icons.theme`, so your
@@ -38,12 +38,12 @@ current icon set is left alone.
 
 | role | colour | |
 |---|---|---|
-| background | `#0b0b0d` | near black, no blue cast |
-| foreground | `#f2efe9` | warm off-white, easier on the eyes than pure white |
+| background | `#090a0c` | graphite black, a cool cast so the orange stays the only warm note |
+| foreground | `#f0f2f5` | cool off-white, easier on the eyes than pure white |
 | accent | `#f7931a` | Bitcoin orange, used for the active border, cursor and highlights |
-| selection | `#3a2a15` | amber-tinted selection so it reads as the accent, not as grey |
-| muted | `#8a8073` | comments and inactive text |
-| red / green / yellow | `#e04b3a` / `#8fb339` / `#e3a72f` | warm, desaturated so they sit next to the accent |
+| selection | `#241a10` | ember-tinted selection so it reads as the accent, not as grey |
+| muted | `#8c929b` | comments and inactive text |
+| red / green / yellow | `#dd4c3c` / `#89ad3c` / `#c99a2e` | desaturated so they sit under the accent |
 
 ## Also on OmarchyTV
 
