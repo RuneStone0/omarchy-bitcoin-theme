@@ -10,21 +10,38 @@ daily use. The shipped `backgrounds/01-bitcoin-blocks.png` is the same wall with
 
 ## Install
 
-From the Omarchy menu: **Install > Theme**, then paste the repository URL:
+One command, which clones the theme and applies it straight away:
+
+```bash
+omarchy theme install https://github.com/RuneStone0/omarchy-bitcoin-theme
+```
+
+It lands in `~/.config/omarchy/themes/bitcoin` and runs `omarchy-theme-set bitcoin` for you, so there
+is nothing to pick afterwards.
+
+The same thing from the Omarchy menu: **Install > Theme**, then paste the repository URL:
 
 ```
 https://github.com/RuneStone0/omarchy-bitcoin-theme
 ```
 
-Or by hand:
+Or by hand, if you want to place it yourself:
 
 ```bash
 git clone https://github.com/RuneStone0/omarchy-bitcoin-theme \
   ~/.config/omarchy/themes/bitcoin
+omarchy theme set bitcoin
 ```
 
-Then pick **bitcoin** in the theme menu (`Super + Space` > Style > Theme, or `omarchy-theme-set
-bitcoin`).
+To pick up later commits:
+
+```bash
+omarchy theme update
+```
+
+That is `git pull` in every theme you installed from a clone. On a machine where you have edited the
+theme locally, pull in place rather than running `install` again: install deletes the existing
+`bitcoin` folder before cloning.
 
 ## What is in here
 
